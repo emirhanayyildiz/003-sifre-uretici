@@ -1,13 +1,18 @@
-# Güçlü Şifre Üretici
+# Python Password Generator
 
-Seçilen uzunlukta rastgele güvenli şifre oluşturur.
+A desktop password-generator project that creates a random password using a user-selected length.
 
-## Kurulum ve Çalıştırma
-Bu proje Python'ın standart `tkinter` kütüphanesini kullanır, ek kurulum gerektirmez.
+## Requirements
+
+- Python 3
+- Tkinter
+
+## Run
 
 ```bash
 python 003_sifre_uretici.py
 ```
 
-## Lisans
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+## License
+
+MIT. See [LICENSE](LICENSE).
